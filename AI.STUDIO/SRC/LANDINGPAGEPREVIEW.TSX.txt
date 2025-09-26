@@ -1,0 +1,43 @@
+import React from "react";
+
+export default function LandingPagePreview() {
+  return (
+    <div className="mt-10 p-8 bg-gray-900 rounded-2xl">
+      <h2 className="text-3xl font-extrabold mb-4">🚀 Landing Page Preview</h2>
+      <p className="mb-4">
+        High-converting landing page with urgency CTAs, upsells, and subscription
+        tiers.
+      </p>
+
+      <div className="grid md:grid-cols-3 gap-6">
+        <div className="p-4 bg-gray-800 rounded-xl">
+          <h3 className="text-xl font-bold">Starter</h3>
+          <p>$9 / month</p>
+          <button className="bg-blue-600 px-4 py-2 mt-3 rounded">
+            Subscribe
+          </button>
+        </div>
+        <div className="p-4 bg-gray-800 rounded-xl border-2 border-yellow-500">
+          <h3 className="text-xl font-bold">Pro</h3>
+          <p>$29 / month</p>
+          <button className="bg-yellow-600 px-4 py-2 mt-3 rounded">
+            Subscribe
+          </button>
+        </div>
+        <div className="p-4 bg-gray-800 rounded-xl">
+          <h3 className="text-xl font-bold">Agency</h3>
+          <p>$99 / month</p>
+          <button className="bg-green-600 px-4 py-2 mt-3 rounded">
+            Subscribe
+          </button>
+        </div>
+      </div>
+
+      <div className="mt-6">
+        <button className="bg-red-600 px-6 py-3 rounded-lg">
+          One-Time Project $199
+        </button>
+      </div>
+    </div>
+  );
+}
